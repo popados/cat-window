@@ -2,19 +2,6 @@ export function createHomeView(onNavigate) {
     const container = document.createElement("section");
     container.className = "landing-view";
 
-    const hero = document.createElement("div");
-    hero.className = "landing-hero";
-
-    const title = document.createElement("h1");
-    title.textContent = "The Cat Window";
-
-    const subtitle = document.createElement("p");
-    subtitle.textContent = "The Cat Window is a heartfelt blend of fact, personality, and resourcefulness. Aiming to provide a comprehensive view of feline friends through various sections.";
-    
-    hero.appendChild(title);
-    hero.appendChild(subtitle);
-    container.appendChild(hero);
-
     const sectionGrid = document.createElement("div");
     sectionGrid.className = "section-panel-grid";
 
@@ -27,10 +14,10 @@ export function createHomeView(onNavigate) {
             name: "About",
             summary: "Background and personality notes about my cats. Includes information on the site."
         },
-        {
-            name: "Articles",
-            summary: "Curated external cat-care reads with personal reactions."
-        },
+        // {
+        //     name: "Articles",
+        //     summary: "Curated external cat-care reads with personal reactions."
+        // },
         {
             name: "Blog",
             summary: "Single-post reading view that includes a history of posts."
@@ -47,10 +34,10 @@ export function createHomeView(onNavigate) {
             name: "Facts",
             summary: "Short cat facts section for quick reading."
         },
-        {
-            name: "Events",
-            summary: "Upcoming cat events and date highlights."
-        },
+        // {
+        //     name: "Events",
+        //     summary: "Upcoming cat events and date highlights."
+        // },
         {
             name: "Contact",
             summary: "Contact and social media links to connect."

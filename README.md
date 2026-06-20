@@ -206,7 +206,40 @@ Daily Checklist:
 
 Work on determining how I want to set the base site. Look into MySQL for a database to connect up that I can store data for impressions, articles, blogs, links, events, or facts.
 
+***
 
+### Day 05 | 6/16/2026 - Tuesday
+
+Cleaning up the ui today
+
+```markdown
+What I changed:
+
+- Improved global typography and page atmosphere:
+- Added expressive display/body fonts (Bungee + Space Grotesk)
+- Upgraded body background from flat gray to layered gradient
+- Improved base line-height/text rendering
+File: default.css
+- Added a dedicated cleanup layer for component consistency:
+- Better spacing rhythm across hero, panels, cards, and footer
+- Softer corner treatment on major surfaces
+- Cleaner text contrast for content-heavy blocks
+- Fixed image sizing behavior in blog post image grids (prevents awkward fixed-width behavior)
+- Added consistent transitions and strong focus-visible states for keyboard accessibility
+- Improved form focus styling
+File: app.css
+- Tuned responsive behavior after typography updates:
+- Better small-screen heading and control sizing
+- Improved footer/mobile spacing
+File: responsive.css
+- Removed an empty CSS ruleset that triggered diagnostics:
+
+If you want, I can do a second pass that is more opinionated visually (bolder layout/animation changes) while keeping your current content structure:
+
+Subtle refinement only (safe, minimal risk)
+Medium redesign (stronger hierarchy and visual personality)
+Bold redesign (distinct new visual direction)
+```
 
 ***
 

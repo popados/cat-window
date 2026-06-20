@@ -21,12 +21,12 @@ export function createNavigation(onNavigate, activePage = "home") {
     const pages = [
         { id: "home", label: "Home" },
         { id: "about", label: "About" },
-        { id: "articles", label: "Articles" },
+        // { id: "articles", label: "Articles" },
         { id: "blog", label: "Blog" },
         { id: "gallery", label: "Gallery" },
         { id: "shop", label: "Shop" },
         { id: "facts", label: "Facts" },
-        { id: "events", label: "Events" },
+        // { id: "events", label: "Events" },
         { id: "contact", label: "Contact" },
     ];
 

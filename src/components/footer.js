@@ -1,12 +1,12 @@
 const footerPages = [
     { id: "home", label: "Home" },
     { id: "about", label: "About" },
-    { id: "articles", label: "Articles" },
+    // { id: "articles", label: "Articles" },
     { id: "blog", label: "Blog" },
     { id: "gallery", label: "Gallery" },
     { id: "shop", label: "Shop" },
     { id: "facts", label: "Facts" },
-    { id: "events", label: "Events" },
+    // { id: "events", label: "Events" },
     { id: "contact", label: "Contact" },
 ];
 
@@ -19,11 +19,12 @@ export function createFooter(onNavigate, activePage = "home") {
 
     const logoSlot = document.createElement("div");
     logoSlot.className = "footer-logo-slot";
-    logoSlot.setAttribute("aria-label", "Logo placeholder");
+    logoSlot.setAttribute("aria-label", "Cat Window logo");
 
-    const logoLabel = document.createElement("span");
-    logoLabel.textContent = "Logo";
-    logoSlot.appendChild(logoLabel);
+    const logoImage = document.createElement("img");
+    logoImage.src = "/favicon%20copy.svg";
+    logoImage.alt = "Cat Window logo";
+    logoSlot.appendChild(logoImage);
 
     const brandTitle = document.createElement("h2");
     brandTitle.textContent = "Cat Window";

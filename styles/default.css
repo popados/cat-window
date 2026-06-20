@@ -1,14 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee:wght@400&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
 :root {
 --main-color: #d8d2e1;
 --secondary-color: #34435e;
---nav-bg-color: #1c1d21;
---link-color: #f0b729;
+--nav-bg-color: #f4f6fb;
+--link-color: #2f4f83;
 --last-color: #a4d2d1;
 --active-color: #b8932f;
 --primary-color: #586BA4;
 --accent-color: #FFE74C;
 --text-color: #221D23;
 --accent-color-2: #F78764;
+--surface-border: #2b3349;
+--surface-shadow: #7e9cd0;
+--surface-deep: #e3e9f6;
+--surface-mid: #edf2fb;
+--surface-soft: #ffffff;
+--paper-light: #fffaf5;
 }
 
 * {
@@ -20,10 +28,14 @@ box-sizing: border-box;
 body {
 color: var(--text-color);
 width: 100%;
-height: 100vh;
-background-color: rgb(67,67,67);
-font-family: sans-serif;
+min-height: 100vh;
+background:
+linear-gradient(180deg, rgba(255, 255, 255, 0.3), rgba(244, 247, 255, 0.35)),
+radial-gradient(circle at 10% 20%, #fffaf5 0%, #eef4ff 48%, #e4ecff 100%);
+font-family: "Space Grotesk", "Segoe UI", Tahoma, sans-serif;
 font-size: 16px;
+line-height: 1.6;
+text-rendering: optimizeLegibility;
 }
 
 
@@ -32,8 +44,22 @@ color: var(--link-color);
 text-decoration: none;
 }
 
-::before, ::after
-{
-
+h1,
+h2,
+h3,
+.app-navigation button,
+.site-footer-block h2,
+.gallery-tab,
+.post-card-toggle,
+.contact-form button {
+font-family: "Bungee", "Trebuchet MS", sans-serif;
+letter-spacing: 0.6px;
 }
+
+button,
+input,
+textarea {
+font-family: inherit;
+}
+
 

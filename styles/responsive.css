@@ -54,7 +54,19 @@
 
     /* Layout */
     .landing-hero {
+        grid-template-columns: 1fr;
         padding: 1.25rem;
+    }
+
+    .landing-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .app-navigation button,
+    .footer-links a,
+    .gallery-tab {
+        font-size: 0.9rem;
+        letter-spacing: 0.4px;
     }
 
     .section-panel-grid {
@@ -144,11 +156,27 @@
     }
 
     .landing-hero h1 {
-        font-size: 1.4rem;
+        font-size: 1.45rem;
     }
 
     .landing-hero p {
-        font-size: 0.9rem;
+        font-size: 0.95rem;
+    }
+
+    .site-footer {
+        padding: 1rem;
+    }
+
+    .site-footer-block h2,
+    .about-view h1,
+    .articles-view h1,
+    .blog-view h1,
+    .gallery-view h1,
+    .facts-view h1,
+    .shop-view h1,
+    .events-view h1,
+    .contact-view h1 {
+        font-size: 0.95rem;
     }
 
     .app-navigation {

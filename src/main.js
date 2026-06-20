@@ -5,26 +5,37 @@ import { createNavigation } from "./components/navigation.js";
 import { createContactView } from "./components/contactView.js";
 import { createAboutView } from "./components/aboutView.js";
 import { createHomeView } from "./components/homeView.js";
-import { createArticlesView } from "./components/articlesView.js";
+// import { createArticlesView } from "./components/articlesView.js";
 import { createBlogView } from "./components/blogView.js";
 import { createGalleryView } from "./components/galleryView.js";
 import { createFactsView } from "./components/factsView.js";
 import { createShopView } from "./components/shopView.js";
-import { createEventsView } from "./components/eventsView.js";
+// import { createEventsView } from "./components/eventsView.js";
 import { createFooter } from "./components/footer.js";
+import { createLandingHero } from "./components/landingHero.js";
 
 const app = document.getElementById("app");
 const footerRoot = document.querySelector("body > footer");
+// Dark mode persistence is temporarily disabled.
+/*
+const savedTheme = localStorage.getItem("cat-window-theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+} else {
+    document.body.classList.remove("dark-mode");
+}
+*/
 
 const validPages = new Set([
     "home",
     "about",
-    "articles",
+    // "articles",
     "blog",
     "gallery",
     "facts",
     "shop",
-    "events",
+    // "events",
     "contact",
 ]);
 
@@ -50,16 +61,17 @@ async function renderApp(data = {}) {
     const nav = createNavigation(handleNavigate, currentPage);
 
     app.appendChild(nav);
+    app.appendChild(createLandingHero());
 
     switch (currentPage) {
         case "about":
             const aboutView = createAboutView();
             app.appendChild(aboutView);
             break;
-        case "articles":
-            const articlesView = createArticlesView();
-            app.appendChild(articlesView);
-            break;
+        // case "articles":
+        //     const articlesView = createArticlesView();
+        //     app.appendChild(articlesView);
+        //     break;
         case "blog":
             const blogView = createBlogView();
             app.appendChild(blogView);
@@ -76,10 +88,10 @@ async function renderApp(data = {}) {
             const shopView = createShopView();
             app.appendChild(shopView);
             break;
-        case "events":
-            const eventsView = createEventsView();
-            app.appendChild(eventsView);
-            break;
+        // case "events":
+        //     const eventsView = createEventsView();
+        //     app.appendChild(eventsView);
+        //     break;
         case "contact":
             const contactView = createContactView();
             app.appendChild(contactView);
