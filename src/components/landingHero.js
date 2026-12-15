@@ -8,14 +8,11 @@ export function createLandingHero() {
     const heroMeta = document.createElement("div");
     heroMeta.className = "landing-hero-meta";
 
-    const themeToggle = document.createElement("button");
+    const themeToggle = document.createElement("a");
     themeToggle.className = "landing-theme-toggle";
-    themeToggle.type = "button";
     themeToggle.href = "#home";
     // themeToggle.disabled = true;
     themeToggle.textContent = "Home";
-    themeToggle.setAttribute("aria-label", "Light Mode");
-    themeToggle.setAttribute("aria-pressed", "false");
 
     // Dark mode toggle is temporarily disabled.
     /*

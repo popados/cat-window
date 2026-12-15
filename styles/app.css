@@ -1567,15 +1567,18 @@ p,
 }
 
 .landing-theme-toggle {
+    display: inline-block;
     padding: 0.3rem 0.7rem;
     border: 2px solid var(--surface-border);
     background: #fff4d8;
     color: #1f2b42;
+    cursor: pointer;
     box-shadow: 3px 3px 0 #9eb5df;
     text-transform: uppercase;
     letter-spacing: 0.8px;
-    font-size: 0.75rem;
+    font-size: 0.85rem;
     font-weight: 700;
+    text-decoration: none;
 }
 
 /* .landing-theme-toggle:disabled {
